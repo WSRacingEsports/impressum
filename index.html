@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b10">
+  <meta name="robots" content="index,follow">
+  <title>Impressum | WS Racing eSports e.V.</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080b10;
+      --panel: #101720;
+      --yellow: #f0df00;
+      --blue: #005da9;
+      --text: #f5f7fa;
+      --muted: #aab4c0;
+      --line: rgba(255,255,255,.13);
+    }
+    * { box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse at 90% 8%, rgba(0,93,169,.2), transparent 38%),
+        var(--bg);
+      font: 16px/1.65 "Segoe UI", Arial, sans-serif;
+    }
+    a { color: var(--yellow); }
+    .top {
+      border-bottom: 1px solid var(--line);
+      background: rgba(0,0,0,.24);
+    }
+    .wrap { width: min(920px, calc(100% - 36px)); margin: 0 auto; }
+    .top-inner {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand {
+      color: var(--text);
+      font-size: .88rem;
+      font-weight: 900;
+      letter-spacing: .08em;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+    .brand span { color: var(--yellow); }
+    .top a:last-child { font-size: .9rem; }
+    main { padding: clamp(64px, 10vw, 110px) 0 90px; }
+    .eyebrow {
+      color: var(--yellow);
+      font-size: .78rem;
+      font-weight: 900;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 12px 0 38px;
+      font-size: clamp(3rem, 9vw, 6.5rem);
+      line-height: .95;
+      letter-spacing: -.06em;
+      text-transform: uppercase;
+    }
+    .card {
+      max-width: 700px;
+      padding: clamp(24px, 5vw, 44px);
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--yellow);
+      background: linear-gradient(135deg, rgba(21,31,42,.96), rgba(16,23,32,.92));
+      box-shadow: 0 24px 70px rgba(0,0,0,.22);
+    }
+    h2 {
+      margin: 0 0 12px;
+      color: var(--yellow);
+      font-size: 1rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    p { margin: 0 0 30px; }
+    p:last-child { margin-bottom: 0; }
+    .footer {
+      padding: 22px 0;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: .85rem;
+    }
+    @media (max-width: 500px) {
+      .top-inner { min-height: 66px; }
+      .top a:last-child { font-size: .8rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="./">WS Racing <span>eSports</span> e.V.</a>
+      <a href="mailto:info.wsracingesports@gmail.com">Kontakt</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="eyebrow">WS Racing eSports e.V.</div>
+    <h1>Impressum</h1>
+    <article class="card">
+      <section>
+        <h2>Angaben gemäß § 5 DDG</h2>
+        <p>WS Racing eSports e.V.<br>
+          Mittelstraße 3<br>
+          56237 Wirscheid<br>
+          Deutschland</p>
+      </section>
+      <section>
+        <h2>Vertreten durch den Vorstand</h2>
+        <p>Vorsitzender: Willem Häger<br>
+          Vorsitzender: Fabian Buhl</p>
+      </section>
+      <section>
+        <h2>Kontakt</h2>
+        <p>E-Mail: <a href="mailto:info.wsracingesports@gmail.com">info.wsracingesports@gmail.com</a></p>
+      </section>
+      <section>
+        <h2>Vereinsregister</h2>
+        <p>Registergericht: Amtsgericht Montabaur<br>
+          Registernummer: VR 21707</p>
+      </section>
+    </article>
+  </main>
+  <footer class="footer">
+    <div class="wrap">© <span id="year"></span> WS Racing eSports e.V.</div>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
